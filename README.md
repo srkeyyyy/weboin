@@ -1,3 +1,4 @@
+
 # Weboin Design Agency Homepage
 
 Modern landing page for Weboin, built with the Next.js App Router. The page includes a hero, services, portfolio, and contact section with responsive styling, SEO metadata, lightweight animations, and optimized local imagery.
