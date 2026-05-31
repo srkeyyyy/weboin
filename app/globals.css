@@ -206,7 +206,6 @@ textarea {
 /* Title animation character initial hidden state */
 .title-char {
   display: inline-block;
-  transform: translateY(105%);
   opacity: 0;
   will-change: transform, opacity;
 }
@@ -226,7 +225,6 @@ textarea {
   }
 
   .title-char {
-    transform: none !important;
     opacity: 1 !important;
   }
 }
