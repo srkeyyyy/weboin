@@ -2,6 +2,7 @@
 
 import type { FormEvent } from "react";
 import { useState } from "react";
+import FloatingBubbles from "./FloatingBubbles";
 
 type FormState = {
   name: string;
@@ -67,8 +68,9 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="section-bubbles section-bubbles--contact relative isolate overflow-hidden bg-zinc-50 py-20 transition-colors sm:py-24 dark:bg-zinc-950"
+      className="relative isolate overflow-hidden bg-zinc-50 py-20 transition-colors sm:py-24 dark:bg-zinc-950"
     >
+      <FloatingBubbles count={8} theme="contact" />
       <div className="relative z-10 mx-auto grid w-full max-w-7xl gap-10 px-5 md:px-10 lg:grid-cols-[0.85fr_1.15fr] lg:px-12">
         <div className="reveal-up">
           <p className="text-sm font-semibold uppercase tracking-normal text-blue-700 dark:text-cyan-200">

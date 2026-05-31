@@ -26,10 +26,7 @@ try {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://weboin.design"),
-  title: {
-    default: "Weboin | Design, Development, and Strategy",
-    template: "%s | Weboin",
-  },
+  title: "Weboin",
   description:
     "Weboin is a modern design agency creating sharp UI/UX, brand systems, websites, and SEO-ready digital experiences for ambitious brands.",
   keywords: [

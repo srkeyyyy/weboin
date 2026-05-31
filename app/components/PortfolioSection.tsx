@@ -1,4 +1,5 @@
 import Image from "next/image";
+import FloatingBubbles from "./FloatingBubbles";
 
 const projects = [
   {
@@ -31,8 +32,9 @@ export default function PortfolioSection() {
   return (
     <section
       id="portfolio"
-      className="section-bubbles section-bubbles--portfolio relative isolate overflow-hidden bg-zinc-950 py-20 text-white transition-colors sm:py-24 dark:bg-black"
+      className="relative isolate overflow-hidden bg-zinc-950 py-20 text-white transition-colors sm:py-24 dark:bg-black"
     >
+      <FloatingBubbles count={8} theme="portfolio" />
       <div className="relative z-10 mx-auto w-full max-w-7xl px-5 md:px-10 lg:px-12">
         <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
           <div className="reveal-up">

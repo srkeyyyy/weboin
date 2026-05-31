@@ -1,4 +1,5 @@
 import type { ReactElement } from "react";
+import FloatingBubbles from "./FloatingBubbles";
 
 type Service = {
   title: string;
@@ -107,8 +108,9 @@ export default function ServicesSection() {
   return (
     <section
       id="services"
-      className="section-bubbles section-bubbles--services relative isolate overflow-hidden bg-white py-20 transition-colors sm:py-24 dark:bg-zinc-900"
+      className="relative isolate overflow-hidden bg-white py-20 transition-colors sm:py-24 dark:bg-zinc-900"
     >
+      <FloatingBubbles count={12} theme="services" />
       <div className="relative z-10 mx-auto w-full max-w-7xl px-5 md:px-10 lg:px-12">
         <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
           <div className="reveal-up">
